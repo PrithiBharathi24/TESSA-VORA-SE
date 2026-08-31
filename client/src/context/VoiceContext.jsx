@@ -2,7 +2,7 @@ import React, { createContext, useState, useEffect } from 'react';
 
 export const VoiceContext = createContext();
 
-export const VoiceProvider = ({ children }) => {
+export function VoiceProvider({ children }) {
   const [isListening, setIsListening] = useState(false);
   const [transcript, setTranscript] = useState('');
   const [isSpeaking, setIsSpeaking] = useState(false);
@@ -144,4 +144,6 @@ export const VoiceProvider = ({ children }) => {
       {children}
     </VoiceContext.Provider>
   );
-};
+}
+
+export default VoiceProvider;
