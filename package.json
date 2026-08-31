@@ -1,0 +1,29 @@
+{
+  "name": "tessa-vora",
+  "version": "1.0.0",
+  "description": "TESSA VORA - AI-Enabled Interactive Learning Companion for Preschool Children",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server"
+  },
+  "keywords": [
+    "preschool",
+    "ai-tutor",
+    "education",
+    "voice-assistant",
+    "react",
+    "express",
+    "mysql",
+    "sequelize"
+  ],
+  "author": "Tessa Vora Team",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
